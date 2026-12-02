@@ -17,3 +17,4 @@ MLS listing photos were left out. Add them only with the listing photographer's 
 
 ## Analytics
 Every page has the Google Analytics tag G-4M8Z6WERS5 (EBD Construction property) just before `</head>`. Copy it into any new page.
+Right after it, every page loads `/call-tracking.js`, which shows Google Ads visitors a Google forwarding number so calls get counted. Copy that line into any new page too, and always write the phone number as 404-925-7481 so it can be swapped.

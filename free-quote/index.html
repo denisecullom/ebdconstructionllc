@@ -22,7 +22,15 @@
 .fq-steps li{background:#fff;padding:1.4rem;border-top:5px solid var(--red)}
 .fq-steps li::before{counter-increment:s;content:"Step " counter(s);display:block;font-family:var(--head);font-weight:600;color:var(--red);margin-bottom:.3rem}
 .fq-steps h3{margin:0 0 .4rem}
-@media (max-width:860px){.fq-steps{grid-template-columns:1fr}}
+@media (max-width:860px){
+  .fq-steps{grid-template-columns:1fr}
+  .fq-hero .hero-photo{order:0}
+  .fq-hero .hero-text{padding-top:1.6rem;padding-bottom:1.8rem}
+  .fq-hero .hero-text p{margin:.8rem 0 1.2rem}
+  .fq-hero .hero-actions .btn{width:100%;text-align:center}
+  .callbar a:first-child{background:var(--red)}
+  .callbar a+a{background:var(--navy-deep)}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "GeneralContractor", "name": "EBD Construction LLC", "url": "https://ebdconstructionllc.com", "telephone": "+1-404-925-7481", "email": "ericbubniak@gmail.com", "logo": "https://ebdconstructionllc.com/img/logo.png", "areaServed": [{"@type": "City", "name": "Gainesville, GA"}, {"@type": "AdministrativeArea", "name": "Hall County, GA"}, {"@type": "City", "name": "Flowery Branch, GA"}, {"@type": "City", "name": "Oakwood, GA"}, {"@type": "City", "name": "Buford, GA"}, {"@type": "City", "name": "Braselton, GA"}, {"@type": "Place", "name": "Chestnut Mountain, GA"}, {"@type": "Place", "name": "Murrayville, GA"}, {"@type": "City", "name": "Clermont, GA"}, {"@type": "City", "name": "Lula, GA"}, {"@type": "City", "name": "Gillsville, GA"}, {"@type": "City", "name": "Cleveland, GA"}, {"@type": "City", "name": "Dahlonega, GA"}, {"@type": "City", "name": "Demorest, GA"}, {"@type": "City", "name": "Cornelia, GA"}, {"@type": "Place", "name": "Lake Lanier"}], "address": {"@type": "PostalAddress", "addressLocality": "Gainesville", "addressRegion": "GA", "addressCountry": "US"}}</script>
 <!-- Google tag (gtag.js) -->
@@ -39,6 +47,7 @@
     if (window.fbq) fbq('track', 'Contact');
   });
 </script>
+<script src="/call-tracking.js"></script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
