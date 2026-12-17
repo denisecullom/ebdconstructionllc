@@ -1,3 +1,7 @@
+# One-hop canonical host: every http and www variant goes straight to https://ebdconstructionllc.com
+http://www.ebdconstructionllc.com/*   https://ebdconstructionllc.com/:splat  301!
+https://www.ebdconstructionllc.com/*  https://ebdconstructionllc.com/:splat  301!
+
 # Send the old domain to the new one
 https://ebdproperties.com/*      https://ebdconstructionllc.com/:splat  301!
 https://www.ebdproperties.com/*  https://ebdconstructionllc.com/:splat  301!
